@@ -1,0 +1,2 @@
+venv/ data/midi/*.mid data/midi/*.midi output/*.keras output/X.npy output/y.npy __pycache__/
+venv/
